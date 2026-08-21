@@ -40,11 +40,13 @@ const About = () => {
           </h2>
 
           <p className="text-slate-300 leading-relaxed">
-            I am Shashank Baxi, a React Frontend Developer and Data Science student focused on building responsive, interactive, and user-friendly web applications using modern technologies like React.js and Tailwind CSS.
+            I’m Shashank Baxi, a Frontend Developer focused on building responsive, interactive, and user-friendly web applications with React.js, JavaScript, Tailwind CSS, and modern web technologies.
+
+I enjoy turning ideas and designs into clean, functional interfaces while focusing on responsive design, reusable components, and maintainable code. Through projects like FlowBoard, I’ve also gained hands-on experience with backend technologies such as Node.js, Express.js, and MongoDB.
           </p>
 
           <p className="text-slate-400 leading-relaxed mt-4">
-            I also have a foundational understanding of Java, which strengthens my programming logic and backend fundamentals. My goal is to grow into a full-stack developer by working on real-world projects, writing clean and maintainable code, and continuously improving my technical and problem-solving skills.
+            I’m continuously improving my development and problem-solving skills, with the goal of growing into a strong Full-Stack Developer by contributing to real-world products and building scalable applications.
           </p>
         </div>
       </div>
