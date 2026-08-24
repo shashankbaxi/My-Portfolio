@@ -44,9 +44,7 @@ const Contact = () => {
                        p-8 md:p-10 shadow-lg"
           >
             <p className="text-slate-300 leading-relaxed max-w-2xl mb-8">
-              I’m open to Frontend Developer, React Developer, and potentially a
-              junior Full Stack Developer opportunities. Feel free to reach out
-              — I’d be happy to connect.
+              I'm open to MERN Stack Developer, React Developer, Frontend Developer, and Junior Full Stack Developer opportunities. Feel free to reach out—I'd be happy to connect.
             </p>
 
             <div className="space-y-4 text-slate-300">
