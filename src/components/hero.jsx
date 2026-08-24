@@ -16,11 +16,11 @@ const Hero = () => {
           </h1>
 
           <h2 className="text-lg sm:text-xl md:text-2xl text-slate-300 font-medium">
-            React Frontend Developer
+           MERN Stack Developer
           </h2>
 
           <p className="text-slate-400 leading-relaxed max-w-xl">
-            Focused on building responsive, interactive, and user-friendly web applications using React.js, JavaScript, and Tailwind CSS, with a strong emphasis on clean UI, performance, and seamless user experience.
+            Building responsive, interactive, and user-friendly web applications using React.js, Node.js, Express.js, MongoDB, and JavaScript, with a strong focus on clean UI, performance, and scalable full-stack solutions.
           </p>
 
           {/* BUTTONS */}
