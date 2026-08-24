@@ -40,13 +40,13 @@ const About = () => {
           </h2>
 
           <p className="text-slate-300 leading-relaxed">
-            I’m Shashank Baxi, a Frontend Developer focused on building responsive, interactive, and user-friendly web applications with React.js, JavaScript, Tailwind CSS, and modern web technologies.
+            I'm Shashank Baxi, a MERN Stack Developer focused on building responsive, interactive, and user-friendly web applications using React.js, JavaScript, Node.js, Express.js, MongoDB, and modern web technologies.
 
-I enjoy turning ideas and designs into clean, functional interfaces while focusing on responsive design, reusable components, and maintainable code. Through projects like FlowBoard, I’ve also gained hands-on experience with backend technologies such as Node.js, Express.js, and MongoDB.
+I enjoy turning ideas into clean, functional applications by building responsive interfaces, reusable components, and reliable backend APIs. Through projects like FlowBoard, I've gained hands-on experience developing full-stack applications, integrating REST APIs, managing databases, and deploying projects.
           </p>
 
           <p className="text-slate-400 leading-relaxed mt-4">
-            I’m continuously improving my development and problem-solving skills, with the goal of growing into a strong Full-Stack Developer by contributing to real-world products and building scalable applications.
+            I'm continuously strengthening my development and problem-solving skills, with the goal of contributing to real-world products and building scalable web applications as a software developer.
           </p>
         </div>
       </div>
