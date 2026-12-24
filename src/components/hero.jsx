@@ -33,7 +33,7 @@ const Hero = () => {
             </a>
 
             <a
-              href="/myresume.pdf"
+              href="/Shashank-CV.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="px-6 py-3 rounded-lg border border-[#00EFA5] text-[#00EFA5] font-medium hover:bg-[#00EFA5] hover:text-[#0B0010] transition-all duration-300"
