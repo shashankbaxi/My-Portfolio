@@ -1,3 +1,4 @@
+
 import React from "react";
 import Navbar from "./components/Navbar";
 import Hero from "./components/hero";
@@ -10,7 +11,7 @@ import ScrollToTop from "./components/ScrollToTop";
 
 function App() {
   return (
-    <div className="bg-black min-h-screen">
+    <div className="bg-[#0B0010] min-h-screen">
       <Navbar />
       <Hero />
       <About />
